@@ -1,0 +1,6 @@
+runConfig:
+  minInstances: 0
+  maxInstances: 5
+  cpu: 1
+  memoryMiB: 512
+# Add NEXT_PUBLIC_FIREBASE_* environment variables here with BUILD and RUNTIME availability.

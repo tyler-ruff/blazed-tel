@@ -1,0 +1,1 @@
+import Console from '../../../components/console';export default async function Page({params}:{params:Promise<{section?:string[]}>}){const {section}=await params;return <Console section={section?.[0]??'overview'}/>}
