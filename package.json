@@ -14,10 +14,12 @@
         "firebase-admin": "^14.6.0",
         "lucide-react": "^0.468.0",
         "next": "^15.5.0",
+        "nodemailer": "^10.6.6",
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
         "stripe": "^23.3.0",
         "twilio": "^6.4.0",
+        "uuid": "^14.0.3",
         "zod": "^4.6.7"
     },
     "devDependencies": {
